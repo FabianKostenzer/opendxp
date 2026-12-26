@@ -28,7 +28,8 @@
 - [BUGFIX] The installer reads `OPENDXP_INSTALL_INSTALL_BUNDLES`
 - [BUGFIX] The installer warns about unknown bundles in `--install-bundles`
 - [BUGFIX] `opendxp:bundle:install` warns about a bundle without an installer
-- [ENHANCEMENT] Saving data objects, for example in imports, needs up to 38% fewer database queries. New dependencies are written in one transaction, so an element with many relations no longer waits for the disk once per relation
+- [ENHANCEMENT] Saving data objects needs fewer database queries
+- [BUGFIX] Saving an object brick that moved to another field no longer leaves duplicates and outdated inherited values in listings
 
 ## 1.5.10
 - [BUGFIX] An exception at the end of a request, such as a failing cache write, is logged and no longer printed. In debug mode its output was appended to a response that was already sent
