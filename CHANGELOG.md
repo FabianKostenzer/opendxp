@@ -28,6 +28,7 @@
 - [BUGFIX] The installer reads `OPENDXP_INSTALL_INSTALL_BUNDLES`
 - [BUGFIX] The installer warns about unknown bundles in `--install-bundles`
 - [BUGFIX] `opendxp:bundle:install` warns about a bundle without an installer
+- [BUGFIX] Installing on MySQL always marks the core migrations as executed
 
 ## 1.5.10
 - [BUGFIX] An exception at the end of a request, such as a failing cache write, is logged and no longer printed. In debug mode its output was appended to a response that was already sent
